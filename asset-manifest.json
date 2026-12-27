@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/GoPark-Project-Frontend/static/css/main.f4e9fa92.css",
+    "main.js": "/GoPark-Project-Frontend/static/js/main.67907e38.js",
+    "static/media/probka3.png": "/GoPark-Project-Frontend/static/media/probka3.930a57804f345369456f.png",
+    "static/media/probka1.png": "/GoPark-Project-Frontend/static/media/probka1.2f92fa2a2b4b6da04d01.png",
+    "static/media/probka2.png": "/GoPark-Project-Frontend/static/media/probka2.7364f77966b6a9dc6aa1.png",
+    "static/media/homeImg.png": "/GoPark-Project-Frontend/static/media/homeImg.c1eaf698a87361b4dbed.png",
+    "static/media/logo2.svg": "/GoPark-Project-Frontend/static/media/logo2.75c59238c52f31c6e4d7a4c3e409fe67.svg",
+    "index.html": "/GoPark-Project-Frontend/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.f4e9fa92.css",
+    "static/js/main.67907e38.js"
+  ]
+}
