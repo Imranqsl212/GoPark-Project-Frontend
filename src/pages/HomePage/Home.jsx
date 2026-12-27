@@ -1,23 +1,19 @@
-import homeImg from '../../assets/images/poputka.jpg';
 import { Link } from "react-router-dom";
+import photo from "../../assets/images/homeImg.png";
 
-import './Home.scss'
-
-const Home = () => {
-
-
+export default function Home() {
   return (
-    <div>
-      <div className="home">
-          <div className="home__text">
-            <h3 className="home__title">GoPark - платформа для попуток и для оптимизации парковки.</h3>
-            <p className="home__subtitle">Она предоставляет информацию о наличии свободных парковочных мест и помогает найти попутчиков-водителей, делая акцент на безопасности и устойчивости.</p>
-            <Link to="/poputka"><button className="home__btn">Искать Водителя</button></Link>
-          </div>
-          <img className="home__img" src={homeImg} alt=""/>
+    <section className="hero">
+      <div>
+        <p className="eyebrow">Бишкек · Совместные поездки</p>
+        <h1>Нам по пути</h1>
+        <p>Посмотрите, кто едет в вашу сторону, или предложите свой маршрут попутчикам.</p>
+        <div className="actions">
+          <Link className="button" to="/poputka">Найти поездку</Link>
+          <Link className="button secondary" to="/search">Предложить поездку</Link>
+        </div>
       </div>
-    </div>
+      <img src={photo} alt="" width="1200" height="675" />
+    </section>
   );
 }
-
-export default Home;

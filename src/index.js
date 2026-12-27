@@ -1,25 +1,13 @@
-import React from "react";
-import ReactDOM from "react-dom/client";
-import { BrowserRouter } from "react-router-dom";
-
-import { NotificationProvider } from './contexts/notificationContext';
-import NotificationConatiner from "./components/Notification/NotificationConatiner";
-import Conatiner from "./components/common/container";
+import { createRoot } from "react-dom/client";
+import { BrowserRouter, HashRouter } from "react-router-dom";
 import App from "./App";
+import "./styles/main.css";
 
-import './styles/main.scss';
+// A Pages project is served from a subdirectory without history rewrites.
+const Router = process.env.PUBLIC_URL && process.env.PUBLIC_URL !== "/" ? HashRouter : BrowserRouter;
 
-const root = ReactDOM.createRoot(document.getElementById("root"));
-root.render(
-  <BrowserRouter>
-    <NotificationProvider>
-      <div style={{position: 'relative', width: '100%', height: '100vh', minWidth: '360px' }}>
-        <Conatiner>
-          <NotificationConatiner>
-            <App />
-          </NotificationConatiner>
-        </Conatiner>
-      </div>
-    </NotificationProvider>
-  </BrowserRouter>
+createRoot(document.getElementById("root")).render(
+  <Router>
+    <App />
+  </Router>
 );

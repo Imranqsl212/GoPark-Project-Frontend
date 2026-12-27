@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/(poputka|search|probki|about-us|log|reg|change|forgot|otp|reset-password)", "destination": "/index.html" }
+  ]
+}

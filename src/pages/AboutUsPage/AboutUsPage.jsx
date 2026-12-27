@@ -1,68 +1,19 @@
-import React from 'react';
-import '../AboutUsPage/AboutUsPage.scss'
-import Rich from '../../assets/images/about/rich.png' 
+import { Link } from "react-router-dom";
 
-function AboutUsPage(props) {
-    return (
-        <div className='AboutUs'>
-            <div className="about-us-complete-mode">
-                <div className="About-content">
-                    <div className="about-block">
-                        <h2 className="about-block-title">
-                            GoPark - платформа для попуток и для оптимизации парковки.
-                        </h2>
-                        <p className="about-block-subtitle">
-                            Она предоставляет информацию о наличии свободных парковочных мест и помогает найти попутчиков, делая акцент на безопасности и устойчивости.
-                        </p>
-                        <button className="about-block-btn">
-                            Искать попутчика
-                        </button>
-                    </div>
-                </div>
-                <div className="About-content-part">
-                    <div className="about-content-mission">
-                        <div className="about-mission-img">
-                            <img src={Rich} alt="" />
-                        </div>
-                        <div className="about-mission">
-                            <h2 className="about-mission__title">
-                                Миссия и видение Gopark
-                            </h2>
-                            <p className="about-mission__subtitle">
-                                Стремимся создать города, в которых каждая поездка - это возможность <br /> сэкономить время, ресурсы и сделать окружающую среду более <br />  устойчивой. Мы видим будущее, где транспорт станет более умным <br /> и доступным, а города - более дружелюбными и экологически <br /> ответственными.
-                            </p>
-                            <p className="about-mission__percent">
-                                <div className="about-mission__percent-block">
-                                    <h2 className="about-mission__percent-block_title">
-                                        200+
-                                    </h2>
-                                    <p className="about-mission__percent-block_subtitle">
-                                        Водителей
-                                    </p>
-                                </div>
-                                <div className="about-mission__percent-block">
-                                    <h2 className="about-mission__percent-block_title">
-                                        10000
-                                    </h2>
-                                    <p className="about-mission__percent-block_subtitle">
-                                        Более поездок за год 
-                                    </p>
-                                </div>
-                                <div className="about-mission__percent-block">
-                                    <h2 className="about-mission__percent-block_title">
-                                        15%
-                                    </h2>
-                                    <p className="about-mission__percent-block_subtitle">
-                                        Всего при регистрации
-                                    </p>
-                                </div>
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    );
+export default function AboutUsPage({ demo }) {
+  return (
+    <section className="narrow">
+      <h1>О GoPark</h1>
+      <div className="panel">
+        <h2>Попутки в Бишкеке</h2>
+        <p>Ищите поездки по месту отправления или назначения. Водитель указывает время, количество мест и точку встречи. Бронирование и оплата в этом прототипе недоступны.</p>
+        <p>{demo
+          ? "В деморежиме можно добавить поездку без аккаунта. Она останется только в этом браузере. Восстановить исходные примеры можно внизу списка."
+          : "Войдите в аккаунт, чтобы читать и публиковать поездки. Другие участники увидят маршрут и ваш комментарий."}</p>
+        <h2>Парковки</h2>
+        <p>Снимки и данные о местах приведены для примера. Текущую занятость парковок сервис не отслеживает.</p>
+        <Link to="/poputka">Перейти к поездкам →</Link>
+      </div>
+    </section>
+  );
 }
-
-export default AboutUsPage;
